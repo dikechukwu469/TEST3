@@ -1,0 +1,11 @@
+{
+  "name": "pain_bugg_cmds",
+  "version": "1.0.1",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "pino": "^9.0.0"
+  }
+}
