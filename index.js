@@ -1,4 +1,5 @@
-
+console.log("Bot is starting...");
+console.log("Node version:", process.version);
 const {default:makeWASocket,useMultiFileAuthState,DisconnectReason,fetchLatestBaileysVersion}=require("@whiskeysockets/baileys");
 const pino=require("pino");
 const http=require("http");
